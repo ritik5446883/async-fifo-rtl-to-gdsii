@@ -96,6 +96,14 @@ Each run requested 1,000 randomized write sequence items and 1,000 randomized re
 
 All random runs had zero remaining words and zero UVM errors/fatal errors. The full results, including coverage for each run, are available in [the regression CSV](reports/verification/uvm_regression_summary.csv).
 
+#### Regression visualizations
+
+The charts are generated from the recorded CSV; these are measured simulation results rather than illustrative waveforms.
+
+![UVM regression: matched reads by clock configuration and random seed](docs/images/uvm-regression-matched-reads.svg)
+
+![UVM regression: write and read functional coverage by clock configuration and random seed](docs/images/uvm-regression-functional-coverage.svg)
+
 #### Directed and reset tests
 
 | Test | Recorded result |
