@@ -4,7 +4,7 @@ A parameterizable dual-clock FIFO, verified with SystemVerilog and implemented u
 
 **Implementation milestone:** December 2026 · **Author:** Ritik Choudhary
 
-> **Portfolio status:** implementation and verification milestones are complete; reviewed original RTL, testbenches and scripts will be added from the implementation workspace. UVM is a planned extension.
+> **Portfolio status:** RTL, SystemVerilog verification sources, timing constraints and regression scripts are available in this repository. The recorded RTL-to-GDSII implementation and post-layout directed simulation are complete. UVM is a planned extension.
 
 ## Highlights
 
