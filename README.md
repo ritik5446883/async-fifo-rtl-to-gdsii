@@ -24,6 +24,12 @@ A parameterizable dual-clock FIFO, verified with SystemVerilog, assertions and a
 | Post-layout SDF path-delay annotation | 896/896 (100%) |
 | Exported GDSII | Independently opened in Calibre DESIGNrev |
 
+## Learning objectives
+
+- Design a dual-clock RTL block with safe pointer synchronization and independent reset release.
+- Verify data ordering, reset recovery, wraparound and clock-ratio corner cases using self-checking SystemVerilog and UVM.
+- Practice timing constraints, synthesis, physical implementation and gate-level simulation.
+
 ## Architecture
 
 ```mermaid
@@ -138,6 +144,12 @@ The script produces logs and a CSV summary under `sim/uvm/regression/`. See [UVM
 - Unique cell types: 38
 - Tools: Cadence Xcelium, SimVision, Genus, Innovus (Stylus Common UI), Calibre DESIGNrev
 
+## Evidence and design review
+
+- [Recorded physical-design and simulation screenshots](Images/) (archived original captures; filenames reflect capture time).
+- [Recorded UVM regression data](reports/verification/uvm_regression_summary.csv).
+- [Implementation and timing summary](docs/results/implementation_summary.md) (curated from the recorded project metrics, not a replacement for raw tool reports).
+
 ## Repository organization
 
 | Directory | Contents |
@@ -150,7 +162,7 @@ The script produces logs and a CSV summary under `sim/uvm/regression/`. See [UVM
 | `reports/verification/` | Recorded UVM regression summary CSV |
 | `constraints/` | User-authored timing constraints |
 | `scripts/` | Simulation and regression scripts |
-| `docs/` | Sanitized design documentation and permitted illustrations, when added |
+| `docs/` | Curated implementation summary and measured-regression charts |
 
 ## Reproducing the RTL tests
 
